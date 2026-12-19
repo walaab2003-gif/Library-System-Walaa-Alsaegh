@@ -37,11 +37,11 @@ A multi-page web application built by **Walaa Alsaegh** using **Python**, **Stre
 
 | Add Book & Validation | Check-In / Check-Out |
 | :---: | :---: |
-| ![Add Book Page](assets/add_book.png) | ![Check-In Check-Out Page](assets/checkin_checkout.png) |
+| ![Add Book Page](add_book.png) | ![Check-In Check-Out Page](checkin_checkout.png) |
 
 | Search & Inventory | Summary Dashboard |
 | :---: | :---: |
-| ![Search & Inventory Page](assets/search_inventory.png) | ![Summary Dashboard](assets/summary_dashboard.png) |
+| ![Search & Inventory Page](search_inventory.png) | ![Summary Dashboard](summary_dashboard.png) |
 
 
 
