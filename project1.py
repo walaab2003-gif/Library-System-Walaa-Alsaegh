@@ -1,7 +1,7 @@
-import os  # check if CSV file exists
-from datetime import date, timedelta  # handle dates and due dates
-import pandas as pd  # data tables and CSV
-import streamlit as st  # web app UI
+import os  
+from datetime import date, timedelta  
+import pandas as pd  
+import streamlit as st  
 
 # basic page setup
 st.set_page_config(page_title="Library System", page_icon="📚", layout="wide")
